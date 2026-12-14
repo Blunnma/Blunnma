@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="50" viewBox="0 0 880 50">
+<style>
+@keyframes walk{0%,100%{transform:translateX(54px)}19%,24%{transform:translateX(409px)}45%,50%{transform:translateX(826px)}72%,79%{transform:translateX(384px)}96%{transform:translateX(54px)}}
+@keyframes face{0%,47%,99.5%,100%{transform:scaleX(1)}47.1%,99.4%{transform:scaleX(-1)}}
+@keyframes paw{50%{transform:translateX(4px)}}
+@keyframes blink{0%,94%,100%{opacity:1}96%,98%{opacity:0}}
+@keyframes swish{50%{transform:rotate(-16deg)}}
+@keyframes rest{0%,18%,25%,44%,51%,71%,80%,95%{opacity:1}19%,24%,45%,50%,72%,79%,96%,100%{opacity:0}}
+.m{animation:walk 36s linear infinite}.f{animation:face 36s linear infinite}.a{animation:paw .56s steps(2) infinite}.b{animation:paw .56s steps(2) -.28s infinite}.eyes{animation:blink 3.8s infinite}.tail{transform-origin:-12px 27px;animation:swish 2.2s ease-in-out infinite}.legs{animation:rest 36s steps(1) infinite}
+@media(prefers-reduced-motion:reduce){g{animation:none!important}.m{transform:translateX(440px)}}
+</style>
+<path stroke="#9785c6" stroke-opacity=".48" stroke-width="2" stroke-dasharray="4 4" d="M8 40H872"/>
+<g class="m"><g class="f" fill="#211931" stroke="#ad98d8" stroke-width="1.3" paint-order="stroke">
+<g class="tail"><path d="M-11 30h-9v-4h-5V14h-4v-4h7v4h2v9h4v2h5z"/></g>
+<path d="M-15 38V24h4v-3H6V10l6 5h6l6-5v18h-4v3h-5v7h-5v-6H-9v6z"/>
+<g class="legs" stroke="none"><g class="a"><path d="M-11 31h5v8h-5z"/></g><g class="b"><path d="M5 31h5v8H5z"/></g></g>
+<path fill="#776092" stroke="none" d="M-11 22H5v2h-16z"/>
+<g class="eyes" fill="#ffdb83" stroke="none"><path d="M12 21h3v3h-3zm8 0h3v3h-3z"/></g>
+<path fill="#fa99b3" stroke="none" d="M16 25h3v2h-3zM6 29h10v2H6z"/>
+</g></g></svg>
