@@ -1,16 +1,21 @@
-## Hi there 👋
+<img src="./summer.png" width="100%" alt="夏夜的山城亮起灯，黑猫睡在窗台上，电脑里飘着一只像素小幽灵。">
 
-<!--
-**Blunnma/Blunnma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 嗨，我是 ShiC0 👋
 
-Here are some ideas to get you started:
+我是一名独立开发者。很多项目都从一句「这个能不能自己做一个？」开始。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+我喜欢做自己想用的小工具，也喜欢试些纯粹觉得好玩的点子。比如，让 Windows 桌面下起雨。
+
+### 最近在折腾
+
+🪟 **DragonDesk** · Windows 动态桌面
+
+想把桌面变成一扇可以换风景的窗。今晚是下雪的咖啡馆，明天也许是雨后的霓虹杂货铺。
+
+🎙️ **面试精灵** · AI 面试练习与复盘
+
+我在琢磨，怎样让 AI 面试官听出你回答里值得追问的细节，也能在你停下来想一想时，耐心等你把话说完。
+
+---
+
+<p align="center"><sub>你也有想做的小工具吗？欢迎<a href="https://github.com/Blunnma/Blunnma/issues">来聊聊</a>。</sub></p>
